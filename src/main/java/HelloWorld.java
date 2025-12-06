@@ -1,13 +1,5 @@
 public class HelloWorld {
- 
-    private String message;
- 
-    public String getMessage() {
-        return message;
+    public HelloWorld(){
+        System.out.println("HelloWorld create");
     }
- 
-    public void setMessage(String message) {
-        this.message = message;
-    }
-     
 }
